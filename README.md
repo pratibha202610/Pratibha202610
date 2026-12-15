@@ -1,15 +1,10 @@
-
-
 <div align="center">
 
-# Hi, I'm Pratibha!
+# Hi, I'm Pratibha! 👋
 
-### Aspiring Software Engineer
+### Aspiring Software Engineer | OSSC Club Member
 
-Welcome to my GitHub profile!
-
-I am passionate about technology, programming,
-and building new things.
+Welcome to my GitHub portfolio.
 
 </div>
 
@@ -17,46 +12,31 @@ and building new things.
 
 ## About Me
 
-- Interested in Artificial Intelligence and Machine Learning.
-- Exploring Web Development.
-- Learning programming step by step.
-- Improving my problem-solving skills.
-- Working towards becoming a Software Engineer.
+- 🌱 I am passionate about technology and programming.
+- 💻 I am learning and building step by step.
+- 🤝 Proud member of the **OSSC Club**.
 
-## Languages and Tools
+## Current Learning Status
 
-<div align="center">
+I am currently learning:
 
-<img src="https://skillicons.dev/icons?i=c,html,css,git,github,vscode" />
+- **HTML**
+- **CSS**
+- **Git**
+- **GitHub Commands**
 
-</div>
+## Projects
 
-## Currently Learning
+### 🩸 Blood Donot
+A project focused on blood donation support.
 
-- C Programming
-- HTML & CSS
-- Git and GitHub
-- Programming Fundamentals
+- **Name:** Blood Donot
+- **Status:** In progress / learning project
 
-## GitHub Statistics
+## Contact
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" width="48%" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" width="48%" />
-
-</div>
-
-## Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
+- 📧 Email: [pattu9900@gmail.com](mailto:pattu9900@gmail.com)
+- 🐙 GitHub: [pratibha202610](https://github.com/pratibha202610)
 
 ---
 
@@ -65,4 +45,3 @@ and building new things.
 ### "Learning, Building, and Growing Every Day."
 
 </div>
-
