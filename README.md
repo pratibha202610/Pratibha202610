@@ -27,10 +27,10 @@ I am currently learning:
 
 ## Projects
 
-### 🩸 Blood Donot
+### 🩸 Blood Donor
 A project focused on blood donation support.
 
-- **Name:** Blood Donot
+- **Name:** Blood Donor
 - **Status:** In progress / learning project
 
 ## Contact
